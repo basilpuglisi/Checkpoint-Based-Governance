@@ -2,7 +2,7 @@
 
 Basil C. Puglisi, basilpuglisi.com
 
-Working Paper, released as preview to final edits and peer review
+Working Paper: Pre-Peer Review
 
 This workbook holds the data behind the paper "AI Literacy at the Frontier of Human-AI Collaboration: An Empirical Look at an Independent Practitioner's 2026 Public AI Use, Multi-AI Governance, Methods, and Multimodal Production." It records how one practitioner used AI platforms from January 1 to December 15, 2026, counted from the account downloads each platform provides.
 
